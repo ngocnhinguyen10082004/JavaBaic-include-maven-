@@ -15,3 +15,4 @@ public class Car extends Vehicle {
         return getBasePrice() * 0.2;
     }
 }
+git init
